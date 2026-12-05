@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "University Admin",
+      "email": "admin@university.edu",
+      "password": "$2a$10$TgQpVTnJNtP6OqVT9lYt.ueguRBeyi372utRUxAIOOrq6i.rPv1ya",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Demo Student",
+      "email": "student@university.edu",
+      "password": "$2a$10$VlfbeFFDdPU5izqlrEeMueBq13Hej6a5xwzbfVHVWbwJi5.doL49W",
+      "role": "student"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Welcome Week",
+      "description": "Meet new students and explore campus life.",
+      "date": "2026-12-15"
+    }
+  ],
+  "clubs": [
+    {
+      "id": 1,
+      "name": "Programming Club",
+      "description": "Build projects, learn coding and take part in workshops."
+    },
+    {
+      "id": 2,
+      "name": "Photography Club",
+      "description": "Explore photography and share your creative work."
+    }
+  ],
+  "registrations": [],
+  "joins": [
+    {
+      "clubId": 1,
+      "userId": 2,
+      "status": "pending"
+    }
+  ]
+}
